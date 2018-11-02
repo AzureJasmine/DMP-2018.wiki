@@ -1,1 +1,1 @@
-![](         DMP-2018/Storyboard_Final.jpg       )Storyboard for the mobile application.
+Storyboard for the mobile application.
