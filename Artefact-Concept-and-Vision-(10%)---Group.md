@@ -10,6 +10,7 @@ The motivation behind the creation of this artefact is that many similar applica
 
 Figure 1 shows a screenshot taken whilst using an application of a similar nature, where the user is able to select their preferences from a given menu and design their own cake or cupcake/s for order. The artefact that will be created will have the same concept as the example shown, however instead of using a list format where the user clicks and selects their chosen flavour, for example, a live 3D preview will be used so that the user can interact with the product that they are creating (a cake or cupcake/s) on their mobile phone, and then by using touch gestures they will be able to customise it, e. g. by “dragging and dropping” decorations onto the cake. 
 
+![](https://github.com/kscarlett/DMP-2018/blob/master/Fig_2.jpg)
 
 **Figure 2**
 
