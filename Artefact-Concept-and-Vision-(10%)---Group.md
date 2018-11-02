@@ -4,8 +4,7 @@ The artefact that will be created will be a **mobile application** that allows u
 
 The motivation behind the creation of this artefact is that many similar applications have not yet included a 3D preview feature in their interface. This feature will be very unique to the artefact and will aid towards ensuring that the user has a good experience when using the application. 
 
-
-
+![](https://github.com/kscarlett/DMP-2018/blob/master/Fig_1.jpg)
 
 **Figure 1**
 
