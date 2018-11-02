@@ -1,4 +1,4 @@
 * [Team](team)
 * [Concept](concept)
 * [Storyboard](storyboard)
-* [Storyboard](storyboard)
+* [Artefact Concept and Vision - Group](storyboard)
