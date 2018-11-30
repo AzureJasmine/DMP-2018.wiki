@@ -2,3 +2,4 @@
 * Raia - Designer
 * Megan - Designer
 * Jasmine - Artist
+* Zena - Artist
