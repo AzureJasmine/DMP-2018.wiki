@@ -1,1 +1,1 @@
-![](https://github.com/kscarlett/DMP-2018/blob/ac1e9b1111419b55351a74c9874c85cc1d049abf/Sprint_1_Report.jpg)
+![](https://github.com/kscarlett/DMP-2018/blob/2c982287fbc82dd0114e6761e80df96c9e456a5c/Sprint_1_Report.jpg)
