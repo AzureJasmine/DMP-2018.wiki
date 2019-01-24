@@ -1,1 +1,0 @@
-![](https://github.com/kscarlett/DMP-2018/blob/2c982287fbc82dd0114e6761e80df96c9e456a5c/Sprint_1_Report.jpg)
