@@ -1,4 +1,4 @@
-SPRINT REPORTS (SCRUM):
+**SPRINT REPORTS (SCRUM):**
 
 * Sprint 1 Report (Weeks 2.1, 2.2) 
 **Scrum Master - Jasmine Mannering**
