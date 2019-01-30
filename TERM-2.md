@@ -1,7 +1,7 @@
 SPRINT REPORTS (SCRUM):
 
 * Sprint 1 Report (Weeks 2.1, 2.2) 
-**Scrum Master - Jasmine**
+**Scrum Master - Jasmine Mannering**
 
 ![](https://github.com/kscarlett/DMP-2018/blob/4bba8fb737d1b736f2a4364297074bd615a09611/Sprint1.jpg)
 
