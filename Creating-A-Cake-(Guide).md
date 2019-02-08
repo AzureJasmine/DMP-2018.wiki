@@ -13,7 +13,7 @@ Step 1.4 - Fruit Filling - None or Strawberry or Mixed Berries
 
 Step 2.1 - Icing - Strawberry or Chocolate
 
-Step 2.2 - Top Decorations - Sprinkles or Glazed Cherry or Chocolate Chips
+Step 2.2 - Top Decorations - Sprinkles or Chocolate Chips
 
 
 **Step 3 - Final Touches**
