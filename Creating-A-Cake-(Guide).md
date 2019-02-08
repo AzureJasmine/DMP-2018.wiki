@@ -9,7 +9,7 @@ Step 1.3 - 2nd Layer Cream - Strawberry or Fresh Cream
 Step 1.4 - Fruit Filling - None or Strawberry or Mixed Berries
 
 
-**Step 2 - Decorations **
+**Step 2 - Decorations**
 
 Step 2.1 - Icing - Strawberry or Chocolate
 
