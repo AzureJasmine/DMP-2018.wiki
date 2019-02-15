@@ -8,7 +8,7 @@
 * Sprint 2 Report (Weeks 2.3, 2.4)
 **Scrum Master - Megan Vela**
 
-![](https://github.com/kscarlett/DMP-2018/blob/master/Sprint%20Report2.PNG)
+![](https://github.com/kscarlett/DMP-2018/blob/master/Sprint%20Report2.PNG) 
 
 * Sprint 3 Report (Weeks 2.5, 2.6)
 **Scrum Master - **
