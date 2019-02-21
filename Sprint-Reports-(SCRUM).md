@@ -11,7 +11,7 @@
 ![](https://github.com/kscarlett/DMP-2018/blob/master/Sprint%20Report2.PNG) 
 
 * Sprint 3 Report (Weeks 2.5, 2.6)
-**Scrum Master - **
+**Scrum Master - Raia Karadzhova**
 
 * Sprint 4 Report (Week 2.8)
 **Scrum Master - **
