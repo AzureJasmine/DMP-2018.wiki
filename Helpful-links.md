@@ -1,1 +1,6 @@
 https://www.wix.com/code/home/forum/community-discussion/help-with-if-statement
+
+https://support.wix.com/en/article/wix-code-tutorial-adding-custom-interactivity-with-events
+
+properties panel:
+https://support.wix.com/en/article/wix-code-reacting-to-user-actions-using-events    
