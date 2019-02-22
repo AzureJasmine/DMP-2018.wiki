@@ -4,3 +4,4 @@ https://support.wix.com/en/article/wix-code-tutorial-adding-custom-interactivity
 
 properties panel:
 https://support.wix.com/en/article/wix-code-reacting-to-user-actions-using-events    
+https://support.wix.com/en/article/wix-code-working-with-the-properties-panel
