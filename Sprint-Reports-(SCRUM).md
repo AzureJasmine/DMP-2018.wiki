@@ -11,9 +11,9 @@
 ![](https://github.com/kscarlett/DMP-2018/blob/master/Sprint%20Report2.PNG) 
 
 * Sprint 3 Report (Weeks 2.5, 2.6)
+**Scrum Master - Jasmine Mannering**
 
-
-
+![](https://github.com/AzureJasmine/DMP-2018/blob/master/Sprint3.jpg)
 
 * Sprint 4 Report (Week 2.8)
-**Scrum Master - **
+**Scrum Master - Raia Karadzhova**
