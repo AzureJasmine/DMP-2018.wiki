@@ -17,3 +17,5 @@
 
 * Sprint 4 Report (Week 2.8)
 **Scrum Master - Raia Karadzhova**
+
+![](https://github.com/AzureJasmine/DMP-2018/blob/master/SPRINT_4.jpg)
